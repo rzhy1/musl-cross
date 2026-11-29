@@ -47,6 +47,7 @@ echo "显示结束"
 
 # 更新gmp
 #sed -i "s/^CT_GMP_VERSION=\"[^\"]*\"/CT_GMP_VERSION=\"6.3.0\"/" $(pwd)/.config
+sed -i 's|^CT_GMP_MIRRORS=.*|CT_GMP_MIRRORS="https://ftpmirror.gnu.org/gmp"|' .config
 sed -i 's/^# CT_CC_GCC_USE_GRAPHITE is not set$/CT_CC_GCC_USE_GRAPHITE=y/' "$(pwd)/.config"
 
 # 更新ISL 
