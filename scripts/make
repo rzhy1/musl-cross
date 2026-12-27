@@ -52,7 +52,7 @@ sed -i 's|^CT_GMP_MIRRORS=.*|CT_GMP_MIRRORS="https://ftp.gnu.org/gnu/gmp https:/
 #sed -i 's/^# CT_CC_GCC_USE_GRAPHITE is not set$/CT_CC_GCC_USE_GRAPHITE=y/' "$(pwd)/.config"
 
 # 更新ISL
-#sed -i "s/^CT_ISL_VERSION=\"[^\"]*\"/CT_ISL_VERSION=\"0.28\"/" $(pwd)/.config
+sed -i "s/^CT_ISL_VERSION=\"[^\"]*\"/CT_ISL_VERSION=\"0.28.1\"/" $(pwd)/.config
 
 # 更新MPFR
 #sed -i "s/^CT_MPFR_VERSION=\"[^\"]*\"/CT_MPFR_VERSION=\"4.2.2\"/" $(pwd)/.config
